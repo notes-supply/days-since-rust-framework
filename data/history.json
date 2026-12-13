@@ -729,6 +729,46 @@
       ]
     },
     {
+      "id": "laravel-rust",
+      "name": "Laravel Rust",
+      "classification": "full-stack",
+      "description": "Laravel for Rust: a full-stack Rust web framework.",
+      "repository": "https://github.com/laravel/rust-framework",
+      "first_framework_registry_release": {
+        "at": "2026-11-29T18:25:09.283771Z",
+        "version": "0.1.0",
+        "source": "https://crates.io/api/v1/crates/laravel-rust-macro-support/0.1.0",
+        "yanked": false,
+        "prerelease": false
+      },
+      "lineage_first_framework_registry_release": null,
+      "crate_names": [
+        "laravel-rust",
+        "laravel-rust-cache",
+        "laravel-rust-client",
+        "laravel-rust-console",
+        "laravel-rust-core",
+        "laravel-rust-database",
+        "laravel-rust-database-macros",
+        "laravel-rust-events",
+        "laravel-rust-feature",
+        "laravel-rust-http",
+        "laravel-rust-http-macros",
+        "laravel-rust-macro-support",
+        "laravel-rust-macros",
+        "laravel-rust-model-macros",
+        "laravel-rust-notifications",
+        "laravel-rust-queue",
+        "laravel-rust-queue-macros",
+        "laravel-rust-redis",
+        "laravel-rust-reverb",
+        "laravel-rust-schedule",
+        "laravel-rust-search",
+        "laravel-rust-validation-macros",
+        "laravel-rust-workflow"
+      ]
+    },
+    {
       "id": "leptos",
       "name": "Leptos",
       "classification": "full-stack",
