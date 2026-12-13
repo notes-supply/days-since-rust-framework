@@ -251,9 +251,9 @@
       "description": "A full-stack Rust web framework: pages in html!, fragment patches, typed handlers and live feeds, on hyper.",
       "repository": "https://github.com/corten-run/corten",
       "first_framework_registry_release": {
-        "at": "2026-10-30T02:41:49.038355Z",
-        "version": "0.1.0",
-        "source": "https://crates.io/api/v1/crates/corten-protocol/0.1.0",
+        "at": "2026-11-11T22:16:04.839462Z",
+        "version": "0.2.0",
+        "source": "https://crates.io/api/v1/crates/corten-run/0.2.0",
         "yanked": false,
         "prerelease": false
       },
@@ -702,9 +702,9 @@
       "description": "A web framework written all in Rust: server-owned state, type-checked strings.",
       "repository": "https://github.com/imaimai17468/hypersig",
       "first_framework_registry_release": {
-        "at": "2026-10-19T04:30:02.793518Z",
+        "at": "2026-10-19T04:30:08.363655Z",
         "version": "0.1.0",
-        "source": "https://crates.io/api/v1/crates/hypersig_proc_impl/0.1.0",
+        "source": "https://crates.io/api/v1/crates/hypersig/0.1.0",
         "yanked": false,
         "prerelease": false
       },
@@ -784,9 +784,9 @@
       "description": "Laravel for Rust: a full-stack Rust web framework.",
       "repository": "https://github.com/laravel/rust-framework",
       "first_framework_registry_release": {
-        "at": "2026-11-29T18:25:09.283771Z",
+        "at": "2026-11-29T18:50:36.721595Z",
         "version": "0.1.0",
-        "source": "https://crates.io/api/v1/crates/laravel-rust-macro-support/0.1.0",
+        "source": "https://crates.io/api/v1/crates/laravel-rust-core/0.1.0",
         "yanked": false,
         "prerelease": false
       },
