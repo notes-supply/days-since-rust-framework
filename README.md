@@ -1,6 +1,6 @@
 # days since last rust framework
 
-counter resets are reviewed by hand.
+counts every kind of rust framework: web, gui, terminal ui, game engines, embedded, machine learning, ai agents, actors, rpc and cli. counter resets are reviewed by hand.
 
 ```sh
 mise install

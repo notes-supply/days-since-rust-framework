@@ -38,13 +38,31 @@ pub enum Classification {
     Backend,
     Frontend,
     FullStack,
+    Gui,
+    Tui,
+    Game,
+    Embedded,
+    Cli,
+    Ml,
+    Agent,
+    Actor,
+    Rpc,
 }
 impl Classification {
     pub fn label(self) -> &'static str {
         match self {
-            Self::Backend => "backend",
-            Self::Frontend => "frontend",
-            Self::FullStack => "full-stack",
+            Self::Backend => "web backend",
+            Self::Frontend => "web frontend",
+            Self::FullStack => "full-stack web",
+            Self::Gui => "gui",
+            Self::Tui => "terminal ui",
+            Self::Game => "game engine",
+            Self::Embedded => "embedded",
+            Self::Cli => "cli",
+            Self::Ml => "machine learning",
+            Self::Agent => "ai agent",
+            Self::Actor => "actor",
+            Self::Rpc => "rpc",
         }
     }
 }
