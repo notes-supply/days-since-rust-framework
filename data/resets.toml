@@ -11,3 +11,9 @@ framework = "laravel-rust"
 event = "framework-registry-release"
 approval = "approved"
 note = "crates.io 2026-11-29"
+
+[[reset]]
+framework = "strands-rs"
+event = "framework-registry-release"
+approval = "approved"
+note = "crates.io 2026-12-01"
