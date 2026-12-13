@@ -245,6 +245,30 @@
       ]
     },
     {
+      "id": "corten",
+      "name": "Corten",
+      "classification": "full-stack",
+      "description": "A full-stack Rust web framework: pages in html!, fragment patches, typed handlers and live feeds, on hyper.",
+      "repository": "https://github.com/corten-run/corten",
+      "first_framework_registry_release": {
+        "at": "2026-10-30T02:41:49.038355Z",
+        "version": "0.1.0",
+        "source": "https://crates.io/api/v1/crates/corten-protocol/0.1.0",
+        "yanked": false,
+        "prerelease": false
+      },
+      "lineage_first_framework_registry_release": null,
+      "crate_names": [
+        "corten-cli",
+        "corten-cluster",
+        "corten-feed",
+        "corten-macros",
+        "corten-protocol",
+        "corten-run",
+        "corten-ui"
+      ]
+    },
+    {
       "id": "cot",
       "name": "Cot",
       "classification": "full-stack",
@@ -672,6 +696,31 @@
       ]
     },
     {
+      "id": "hypersig",
+      "name": "hypersig",
+      "classification": "full-stack",
+      "description": "A web framework written all in Rust: server-owned state, type-checked strings.",
+      "repository": "https://github.com/imaimai17468/hypersig",
+      "first_framework_registry_release": {
+        "at": "2026-10-19T04:30:02.793518Z",
+        "version": "0.1.0",
+        "source": "https://crates.io/api/v1/crates/hypersig_proc_impl/0.1.0",
+        "yanked": false,
+        "prerelease": false
+      },
+      "lineage_first_framework_registry_release": null,
+      "crate_names": [
+        "hypersig",
+        "hypersig_cli",
+        "hypersig_desktop",
+        "hypersig_i18n",
+        "hypersig_proc",
+        "hypersig_proc_impl",
+        "hypersig_style",
+        "hypersig_ui"
+      ]
+    },
+    {
       "id": "iron",
       "name": "Iron",
       "classification": "backend",
@@ -1022,6 +1071,24 @@
         "nidrs-openapi-macro",
         "nidrs-valid",
         "nidrs-valid-macro"
+      ]
+    },
+    {
+      "id": "northstack",
+      "name": "Northstack",
+      "classification": "full-stack",
+      "description": "Full-stack framework: Rust, React and SQLite in one binary, typed from the database to the UI.",
+      "repository": "https://github.com/elitan/northstack",
+      "first_framework_registry_release": {
+        "at": "2026-11-17T06:59:11.945647Z",
+        "version": "0.1.0",
+        "source": "https://crates.io/api/v1/crates/northstack/0.1.0",
+        "yanked": false,
+        "prerelease": false
+      },
+      "lineage_first_framework_registry_release": null,
+      "crate_names": [
+        "northstack"
       ]
     },
     {
@@ -2686,6 +2753,32 @@
       "lineage_first_framework_registry_release": null,
       "crate_names": [
         "xitca-web"
+      ]
+    },
+    {
+      "id": "yav",
+      "name": "Yav",
+      "classification": "full-stack",
+      "description": "A Rust-first web framework with a modern frontend developer experience.",
+      "repository": "https://github.com/isaacvay/yav.rs",
+      "first_framework_registry_release": {
+        "at": "2026-10-21T16:59:52.413199Z",
+        "version": "0.1.0",
+        "source": "https://crates.io/api/v1/crates/yav-core/0.1.0",
+        "yanked": false,
+        "prerelease": false
+      },
+      "lineage_first_framework_registry_release": null,
+      "crate_names": [
+        "yav",
+        "yav-build",
+        "yav-cli",
+        "yav-core",
+        "yav-icons",
+        "yav-macros",
+        "yav-router",
+        "yav-server",
+        "yav-ui"
       ]
     },
     {
