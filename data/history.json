@@ -4431,7 +4431,10 @@
       "name": "GPUI",
       "classification": "gui",
       "description": "Zed's GPU-accelerated UI framework, a hybrid immediate and retained mode framework for desktop applications.",
-      "repository": "https://github.com/zed-industries/zed",
+      "repository": "https://github.com/zed-industries/gpui",
+      "historical_repository_urls": [
+        "https://github.com/zed-industries/zed"
+      ],
       "first_framework_registry_release": {
         "at": "2025-10-05T07:55:50.883375Z",
         "version": "0.1.0-test",
@@ -13622,6 +13625,24 @@
       "repository": "https://github.com/AI45Lab/Code"
     },
     {
+      "id": "aimer",
+      "repository": "https://github.com/aimer-rs/aimer",
+      "crate_names": [
+        "aimer"
+      ]
+    },
+    {
+      "id": "aio-rs",
+      "repository": "https://github.com/riagentic/aio-rs",
+      "crate_names": [
+        "aio-rs",
+        "aio-rs-air",
+        "aio-rs-cli",
+        "aio-rs-config",
+        "aio-rs-shell"
+      ]
+    },
+    {
       "id": "aisdk-rs",
       "repository": "https://github.com/lazy-hq/aisdk",
       "crate_names": [
@@ -15443,6 +15464,14 @@
       ]
     },
     {
+      "id": "coldforge",
+      "repository": "https://github.com/konstantinos193/coldforge",
+      "crate_names": [
+        "coldforge",
+        "coldforge-cli"
+      ]
+    },
+    {
       "id": "combu",
       "repository": "https://github.com/suquiya/combu",
       "crate_names": [
@@ -15570,6 +15599,13 @@
       "crate_names": [
         "cotis-web",
         "cotis-web-builder"
+      ]
+    },
+    {
+      "id": "cotter",
+      "repository": "https://github.com/smohekey/cotter",
+      "crate_names": [
+        "cotter"
       ]
     },
     {
@@ -15758,6 +15794,10 @@
         "cruxmont-pg-test-macro",
         "cruxmont-test-utils"
       ]
+    },
+    {
+      "id": "crymbleui-rs",
+      "repository": "https://github.com/wolfgang371/crymbleui-rs"
     },
     {
       "id": "ctchi",
@@ -16116,6 +16156,16 @@
     {
       "id": "draino",
       "repository": "https://github.com/ericfode/draino"
+    },
+    {
+      "id": "drawboy",
+      "repository": "https://github.com/coldsmirk/drawboy",
+      "crate_names": [
+        "drawboy",
+        "drawboy-axum",
+        "drawboy-host",
+        "drawboy-postgres"
+      ]
     },
     {
       "id": "drevo-macros",
@@ -16479,6 +16529,13 @@
         "faithea",
         "faithea-io-core",
         "faithea-macro"
+      ]
+    },
+    {
+      "id": "fanfare",
+      "repository": "https://github.com/udoprog/fanfare",
+      "crate_names": [
+        "fanfare"
       ]
     },
     {
@@ -16885,6 +16942,13 @@
       "crate_names": [
         "fe_osi",
         "fe_rtos"
+      ]
+    },
+    {
+      "id": "fief",
+      "repository": "https://tangled.org/maxdeviant.com/fief",
+      "crate_names": [
+        "fief"
       ]
     },
     {
@@ -17921,6 +17985,14 @@
       ]
     },
     {
+      "id": "haplak",
+      "repository": "https://github.com/fadedbee/haplak",
+      "crate_names": [
+        "haplak",
+        "haplak-cli"
+      ]
+    },
+    {
       "id": "happy",
       "repository": null,
       "crate_names": [
@@ -18237,6 +18309,16 @@
         "idyll-styles",
         "idyll-styles-parse",
         "idyll-wit"
+      ]
+    },
+    {
+      "id": "ignit",
+      "repository": "https://gitlab.com/ignit-gfx/Ignit",
+      "crate_names": [
+        "ignit",
+        "ignit_physics",
+        "ignit_physics_2d",
+        "ignit_physics_3d"
       ]
     },
     {
@@ -18631,6 +18713,10 @@
       ]
     },
     {
+      "id": "kakuzu",
+      "repository": "https://github.com/utachicodes/kakuzu"
+    },
+    {
       "id": "kalgan",
       "repository": "https://github.com/eduardocasas/kalgan",
       "crate_names": [
@@ -18807,6 +18893,15 @@
       "repository": "https://github.com/khonsulabs/kludgine",
       "crate_names": [
         "kludgine"
+      ]
+    },
+    {
+      "id": "knave-ui",
+      "repository": "https://github.com/knave-de/knave-ui",
+      "crate_names": [
+        "knave-app",
+        "knave-renderer",
+        "knave-ui"
       ]
     },
     {
@@ -20166,6 +20261,13 @@
       ]
     },
     {
+      "id": "misty",
+      "repository": "https://github.com/taquangtrung/misty",
+      "crate_names": [
+        "misty"
+      ]
+    },
+    {
       "id": "mithrust",
       "repository": null,
       "crate_names": [
@@ -20864,6 +20966,18 @@
       "repository": "https://github.com/matthewjberger/nightshade",
       "crate_names": [
         "nightshade"
+      ]
+    },
+    {
+      "id": "nilk",
+      "repository": "https://github.com/Nilk-Framework/nilk",
+      "crate_names": [
+        "nilk",
+        "nilk-core",
+        "nilk-embedded-wallet",
+        "nilk-macros",
+        "nilk-mcp",
+        "nilk-solana-mwa"
       ]
     },
     {
@@ -21695,6 +21809,10 @@
       ]
     },
     {
+      "id": "optipus",
+      "repository": "https://github.com/EReale29/optipus"
+    },
+    {
       "id": "orangutan",
       "repository": "https://github.com/NoelMatero/orangutan",
       "crate_names": [
@@ -22029,6 +22147,32 @@
       "repository": "https://github.com/l1an0/persia-rpc",
       "crate_names": [
         "persia-rpc"
+      ]
+    },
+    {
+      "id": "pgpui",
+      "repository": "https://github.com/tridtsatx/pgpui",
+      "crate_names": [
+        "pgpui",
+        "pgpui-bench-metrics",
+        "pgpui-derive-refineable",
+        "pgpui-http-client",
+        "pgpui-macros",
+        "pgpui-platform",
+        "pgpui-platform-android",
+        "pgpui-platform-apple",
+        "pgpui-platform-ios",
+        "pgpui-platform-linux",
+        "pgpui-platform-macos",
+        "pgpui-platform-web",
+        "pgpui-platform-windows",
+        "pgpui-refineable",
+        "pgpui-renderer-d3d11",
+        "pgpui-renderer-wgpu",
+        "pgpui-scheduler",
+        "pgpui-shared-string",
+        "pgpui-sum-tree",
+        "pgpui-util"
       ]
     },
     {
@@ -23118,6 +23262,13 @@
       ]
     },
     {
+      "id": "rexpress",
+      "repository": "https://github.com/savchenko-igor/rexpress",
+      "crate_names": [
+        "rexpress"
+      ]
+    },
+    {
       "id": "rezis",
       "repository": "https://github.com/rezis-work/rezis",
       "crate_names": [
@@ -23855,11 +24006,29 @@
       ]
     },
     {
+      "id": "rustcanvas",
+      "repository": "https://github.com/trmquang93/rustcanvas",
+      "crate_names": [
+        "rustcanvas",
+        "rustcanvas-calendar",
+        "rustcanvas-chrome",
+        "rustcanvas-list",
+        "rustcanvas-share-file",
+        "rustcanvas-swipe-row",
+        "rustcanvas-toast",
+        "rustcanvas-wheel"
+      ]
+    },
+    {
       "id": "rustcn-ui",
       "repository": null,
       "crate_names": [
         "rustcn-ui"
       ]
+    },
+    {
+      "id": "rustez-engine",
+      "repository": "https://github.com/PhantomRunner127/RustEZ"
     },
     {
       "id": "rustf",
@@ -24427,6 +24596,13 @@
       ]
     },
     {
+      "id": "schimmer",
+      "repository": "https://github.com/axiomata-labs/Schimmer",
+      "crate_names": [
+        "schimmer"
+      ]
+    },
+    {
       "id": "sciter-rs",
       "repository": "https://github.com/sciter-sdk/rust-sciter",
       "crate_names": [
@@ -24653,6 +24829,21 @@
         "silex_reactivity",
         "silex_rx",
         "silex_vtable"
+      ]
+    },
+    {
+      "id": "silvan",
+      "repository": "https://github.com/gantro/silvan",
+      "crate_names": [
+        "silvan",
+        "silvan-compiler",
+        "silvan-core",
+        "silvan-macros",
+        "silvan-schema",
+        "silvan-text",
+        "silvan-vector",
+        "silvan-wgpu",
+        "silvan-winit"
       ]
     },
     {
@@ -25612,6 +25803,13 @@
       "repository": "https://github.com/tauri-apps/tao",
       "crate_names": [
         "tao"
+      ]
+    },
+    {
+      "id": "taracea",
+      "repository": "https://github.com/taracea/taracea",
+      "crate_names": [
+        "taracea"
       ]
     },
     {
@@ -26756,6 +26954,20 @@
       ]
     },
     {
+      "id": "vellum",
+      "repository": "https://github.com/0xleft99/vellum",
+      "crate_names": [
+        "vellum-nsh-base",
+        "vellum-nsh-bundler",
+        "vellum-nsh-core",
+        "vellum-nsh-engine",
+        "vellum-nsh-js",
+        "vellum-nsh-macros",
+        "vellum-ssr",
+        "vellum-web"
+      ]
+    },
+    {
       "id": "veloasm",
       "repository": "https://github.com/digiator42/veloasm",
       "crate_names": [
@@ -26863,6 +27075,16 @@
       "repository": "https://github.com/visionary/visionary",
       "crate_names": [
         "visionary"
+      ]
+    },
+    {
+      "id": "viso",
+      "repository": "https://github.com/visoui/viso",
+      "crate_names": [
+        "viso",
+        "viso-file-picker",
+        "viso-geolocator",
+        "viso-secure-storage"
       ]
     },
     {
@@ -27841,11 +28063,22 @@
       ]
     },
     {
+      "id": "zest-ui",
+      "repository": "https://github.com/vasyacullin/zest",
+      "crate_names": [
+        "zest-ui"
+      ]
+    },
+    {
       "id": "zgx",
       "repository": "https://github.com/zeronsh/zgx",
       "crate_names": [
         "zgx"
       ]
+    },
+    {
+      "id": "zidren",
+      "repository": "https://github.com/zidren-lab/zidren"
     },
     {
       "id": "zipity",
@@ -27896,6 +28129,22 @@
       "repository": "https://github.com/hushink/zora",
       "crate_names": [
         "zora"
+      ]
+    },
+    {
+      "id": "zwc",
+      "repository": null,
+      "crate_names": [
+        "zurix",
+        "zwc",
+        "zwc-auth",
+        "zwc-cli",
+        "zwc-config",
+        "zwc-database",
+        "zwc-extensions",
+        "zwc-middleware",
+        "zwc-sdk",
+        "zwc-server"
       ]
     },
     {
