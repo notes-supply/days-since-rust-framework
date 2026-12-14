@@ -1,7 +1,13 @@
-checked_through = "2026-10-16"
+checked_through = "2026-12-13"
 
 [[reset]]
 framework = "proa"
 event = "framework-registry-release"
 approval = "approved"
 note = "crates.io 2026-10-12"
+
+[[reset]]
+framework = "laravel-rust"
+event = "framework-registry-release"
+approval = "approved"
+note = "crates.io 2026-11-29"
