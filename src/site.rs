@@ -2,7 +2,7 @@ use crate::history::{BuildMode, CounterEvent, Framework, History, ResetLedger, u
 use anyhow::{Context, Result as SiteResult, ensure};
 use flate2::{Compression, write::GzEncoder};
 use jiff::{Unit, civil::Date};
-use proa_core::{DataLoader, WebContext, WebRenderSync, WriteError};
+use proa_core::{DataLoader, StaticRaw, WebContext, WebRenderSync, WriteError};
 use proa_macros::{html_sync, xml_sync};
 use std::{borrow::Cow, fs, io::Write, path::Path};
 
@@ -216,7 +216,7 @@ pub fn build(
         &title,
         &description,
         "https://dayssincelastrustframework.com/",
-        html_sync! { <style>r#"html{color-scheme:light dark;font:16px ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}body{box-sizing:border-box;min-height:100vh;margin:0;padding:1rem;display:grid;place-content:center;text-align:center}h1{font-size:clamp(6rem,25vw,12rem);margin:0}a{color:inherit}small,footer,.credit{font-size:.75rem}footer{margin-top:2rem}.credit{position:fixed;bottom:1rem;left:50%;transform:translateX(-50%);margin:0;white-space:nowrap}"#</style> },
+        html_sync! { <style>{StaticRaw(r#"html{color-scheme:light dark;font:16px ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}body{box-sizing:border-box;min-height:100vh;margin:0;padding:1rem;display:grid;place-content:center;text-align:center}h1{font-size:clamp(6rem,25vw,12rem);margin:0}a{color:inherit}small,footer,.credit{font-size:.75rem}footer{margin-top:2rem}.credit{position:fixed;bottom:1rem;left:50%;transform:translateX(-50%);margin:0;white-space:nowrap}"#)}</style> },
         html_sync! {
             <main>{if counter.pending { html_sync! { <small>"preview"</small> } }}
                 <h1>{days}</h1><p>"days since the last rust framework"</p>
@@ -224,6 +224,7 @@ pub fn build(
             <time datetime={date.as_str()}>{date.as_str()}</time>" utc · "<a href={display_url(&counter.event.source).as_ref()}>"source"</a></small></p>
                 <a href="/history/">"history"</a></main>
             <footer><p>"if anything is out of the ordinary, email "<a href="mailto:contact@notes.supply">"contact@notes.supply"</a>" or "<a href="https://github.com/notes-supply/days-since-rust-framework/issues/new">"open an issue"</a></p></footer><p class="credit"><a href="https://github.com/notes-supply/days-since-rust-framework">"github"</a>" · by "<a href="https://portfolio.notes.supply/">"notes"</a></p>
+            <script>{StaticRaw(r#"var h=document.querySelector("h1"),d=Math.floor((Date.now()-Date.parse(document.querySelector("time").dateTime))/864e5);if(d>+h.textContent){h.textContent=d;document.title=d+" days since the last rust framework"}"#)}</script>
         },
     )?;
     let index_size = size("index.html", &index)?;
@@ -254,7 +255,7 @@ pub fn build(
         "rust web framework history",
         "every rust web framework we know of, with its first release date, days since, and what kind it is.",
         "https://dayssincelastrustframework.com/history/",
-        html_sync! { <style>r#"html{color-scheme:light dark;font:16px ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}body{max-width:56rem;margin:3rem auto;padding:0 1rem;text-align:center}a{color:inherit}h1{font-size:1.5rem;margin:1.5rem 0 2.5rem}ul{list-style:none;padding:0}li{margin:2.5rem 0}li>a{font-size:1.1rem;font-weight:600}small{display:block;font-size:.75rem;line-height:1.6;opacity:.65}li small{margin-top:.4rem}.description{max-width:40ch;margin:.5rem auto 0;overflow-wrap:anywhere}"#</style> },
+        html_sync! { <style>{StaticRaw(r#"html{color-scheme:light dark;font:16px ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}body{max-width:56rem;margin:3rem auto;padding:0 1rem;text-align:center}a{color:inherit}h1{font-size:1.5rem;margin:1.5rem 0 2.5rem}ul{list-style:none;padding:0}li{margin:2.5rem 0}li>a{font-size:1.1rem;font-weight:600}small{display:block;font-size:.75rem;line-height:1.6;opacity:.65}li small{margin-top:.4rem}.description{max-width:40ch;margin:.5rem auto 0;overflow-wrap:anywhere}"#)}</style> },
         html_sync! {
             <small><a href="/">"counter"</a></small>{if counter.pending { html_sync! { <small>" preview"</small> } }}
             <h1>"history"</h1><ul>{for item in items { html_sync! { {item} } }}</ul><small><a href="https://github.com/notes-supply/days-since-rust-framework">"github"</a>" · by "<a href="https://portfolio.notes.supply/">"notes"</a></small>
