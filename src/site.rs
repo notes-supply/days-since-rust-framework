@@ -169,7 +169,7 @@ fn social_image(counter: &CounterEvent<'_>, days: i64) -> SiteResult<Vec<u8>> {
             <rect width="1200" height="630" fill="white" /><g text-anchor="middle" font-family={font.as_str()} fill="#171717">
         <text x="600" y="310" font-size="180" font-weight="bold">{days}</text>
         <text x="600" y="380" font-size="28">"days since the last rust framework"</text>
-        <text x="600" y="425" font-size="18">{counter.framework.name.as_str()}" · "{date}" utc"</text>
+        <text x="600" y="425" font-size="18">{counter.framework.name.as_str()}" · "{counter.framework.classification.label()}" · "{date}" utc"</text>
         {if counter.pending { html_sync! { <text x="600" y="155" font-size="14">"preview"</text> } }}
         </g></svg>
     })?;
@@ -209,8 +209,9 @@ pub fn build(
     let date = utc_date(counter.event.at).to_string();
     let title = format!("{days} days since the last rust framework");
     let description = format!(
-        "how many days since the last new rust web framework was released. latest: {}, {date}.",
-        counter.framework.name
+        "how many days since the last new rust framework was released: web, gui, game, embedded, machine learning and more. latest: {} ({}), {date}.",
+        counter.framework.name,
+        counter.framework.classification.label()
     );
     let index = page(
         &title,
@@ -220,7 +221,7 @@ pub fn build(
         html_sync! {
             <main>{if counter.pending { html_sync! { <small>"preview"</small> } }}
                 <h1>{days}</h1><p>"days since the last rust framework"</p>
-                <p><small><a href={display_url(&counter.framework.repository).as_ref()}>{counter.framework.name.as_str()}</a>" · "
+                <p><small><a href={display_url(&counter.framework.repository).as_ref()}>{counter.framework.name.as_str()}</a>" · "{counter.framework.classification.label()}" · "
             <time datetime={date.as_str()}>{date.as_str()}</time>" utc · "<a href={display_url(&counter.event.source).as_ref()}>"source"</a></small></p>
                 <a href="/history/">"history"</a></main>
             <footer><p>"if anything is out of the ordinary, email "<a href="mailto:contact@notes.supply">"contact@notes.supply"</a>" or "<a href="https://github.com/notes-supply/days-since-rust-framework/issues/new">"open an issue"</a></p></footer><p class="credit"><a href="https://github.com/notes-supply/days-since-rust-framework">"github"</a>" · by "<a href="https://portfolio.notes.supply/">"notes"</a></p>
@@ -252,8 +253,8 @@ pub fn build(
         )
     });
     let history = page(
-        "rust web framework history",
-        "every rust web framework we know of, with its first release date, days since, and what kind it is.",
+        "rust framework history",
+        "every rust framework we know of, from web servers to gui toolkits, game engines and embedded runtimes, with its first release date, days since, and what kind it is.",
         "https://dayssincelastrustframework.com/history/",
         html_sync! { <style>{StaticRaw(r#"html{color-scheme:light dark;font:16px ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}body{max-width:56rem;margin:3rem auto;padding:0 1rem;text-align:center}a{color:inherit}h1{font-size:1.5rem;margin:1.5rem 0 2.5rem}ul{list-style:none;padding:0}li{margin:2.5rem 0}li>a{font-size:1.1rem;font-weight:600}small{display:block;font-size:.75rem;line-height:1.6;opacity:.65}li small{margin-top:.4rem}.description{max-width:40ch;margin:.5rem auto 0;overflow-wrap:anywhere}"#)}</style> },
         html_sync! {
